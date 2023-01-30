@@ -1,0 +1,8 @@
+#include <stdio.h>
+
+int main(void) {
+    int n = 5221, sum = 0;
+    while (n) { sum += n % 10; n /= 10; }
+    printf("digit sum of 5221 = %d\n", sum);
+    return 0;
+}
